@@ -1,38 +1,4 @@
 
-Introduction to Healthcare
-
-Coursera
-
-https://coursera.org/verify/G7M14AWX4GW1
-
-
-
-CS50R
-Harvard Univirsity
-
-https://cs50.harvard.edu/certificates/585af261-bce0-41c2-8e90-b440d5291407
-
-
-Artificial Intelligence
-IBM
-https://www.credly.com/badges/97a7ce48-90ea-4923-af99-2b4812b86371
-
-
-
-
-CS50P
-Harvard Univirsity
-https://certificates.cs50.io/9b779ece-6bc2-40a6-950c-401926fe875b.pdf?size=letter
-
-
-
-
-
-CS50X
-Harvard Univirsity
-https://certificates.cs50.io/a7aa23a9-3a76-4968-896a-c664c424b1d9.pdf?size=letter
-
-
 
 AI & Quantum Computing Mastery From Zero to Expert Bootcamp
 School of Ai
